@@ -1,0 +1,28 @@
+{
+  "puremacro": {
+    "releases": {
+      "7.1.0": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "3d2b9ec85932a78b19c19fb7b49893de",
+            "sha256": "b2460b4af64a477fcb246d63ca4dbeb90077139db640ac1064805b1bc50ab8c8"
+          },
+          "downloads": -1,
+          "filename": "puremacro-7.1.0-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "3d2b9ec85932a78b19c19fb7b49893de",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.11",
+          "size": 8584974,
+          "upload_time": "2026-12-19T18:36:41.076635Z",
+          "upload_time_iso_8601": "2026-12-19T18:36:41.076635Z",
+          "url": "./puremacro-7.1.0-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  }
+}
